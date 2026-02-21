@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comentários | Padaria João Neto</title>
+    <link rel="icon" href="images/logo/logo-joao-neto.ico">
+</head>
+
+<body>
+    <header>
+
+        <img src="images/logo/logo-joao-neto.png"
+            alt="logo da padaria do joão neto, um pão de queijo no meio de um x de baguete e escrito padaria do joão neto"
+            height="200px">
+        <h1> Comentários | Padaria João Neto </h1>
+        <hr>
+        <nav id="paginas"> <!-- navegador para páginas do site -->
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="pedidos.html">Pedidos Personalizados</a></li>
+                <li><a href="contato.html">Contatos</a></li>
+                <li><a href="feedback.html">Comentários</a></li>
+                <li><a href="cadastro.html">Cadastro</a></li>
+            </ul>
+            <hr>
+        </nav>
+    </header>
+    <main>
+        <form action="">
+            <fieldset>
+                <legend>informações Pessoais</legend>
+                <label for="name">Nome:</label>
+                <input type="text" id="name">
+                <br>
+                <label for="email">Email:</label>
+                <input type="email" id="email">
+            </fieldset>
+            <fieldset>
+                <legend>Avaliação</legend>
+                <label for="produto-servico">Produto/Serviço:*</label>
+                <select id="produto-servico" required>
+                    <option value="">Selecione uma opção...</option>
+                    <option value="paes">🥖 Pães tradicionais</option>
+                    <option value="doce">🍰 Doces e bolos</option>
+                    <option value="salgado">🥐 Salgados</option>
+                    <option value="atendimento">👥 Atendimento</option>
+                    <option value="ambiente">🏠 Ambiente</option>
+                    <option value="preco">💲 Preços</option>
+                </select>
+                <br>
+                <p>Sua avaliação</p>
+                <input type="radio" id="avaliacao-excelente" name="avaliacao-excelente" value="excelente" required>
+                <label for="avaliacao-excelente">🌟 Excelente</label>
+                <input type="radio" id="avaliacao-bom" name="avaliacao-bom" value="bom">
+                <label for="avaliacao-bom">👍 Bom</label>
+                <input type="radio" id="avaliacao-regular" name="avaliacao-regular" value="regular">
+                <label for="avaliacao-regular">😐 Regular</label>
+                <input type="radio" id="avaliacao-ruim" name="avaliacao-ruim" value="ruim">
+                <label for="avaliacao-ruim">👎 Ruim</label>
+                <br>
+                <textarea name="observacao" id="observacao"
+                    placeholder="Comentários adicionais | Máximo de 500 caracteres" minlength="10" maxlength="500"
+                    required></textarea>
+                <br>
+                <input type="checkbox" id="checkbox-recomendacao" name="checkbox-recomendacao">
+                <label for="checkbox-recomendacao">👍 Recomendaria para amigos?</label>
+                <br>
+                <input type="checkbox" id="checkbox-depoimento" name="checkbox-depoimento">
+                <label for="checkbox-depoimento">📰 Autoriza publicação do depoimento?</label>
+            </fieldset>
+            <input type="submit" value="Enviar">
+        </form>
+    </main>
+</body>
+
+</html>
